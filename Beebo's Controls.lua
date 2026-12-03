@@ -1,5 +1,5 @@
 --[[
-	SlopCode R15 Mobile Controls
+	SlopCode Beebo R15 Controls
 	Robot 64 touch UI (stick, A, B, X, RT, pause) ported to a normal R15 character.
 	Executor script - run it once, re-running replaces the old copy.
 
